@@ -1,0 +1,20 @@
+/* common */
+.coffee-colour {
+    color: #E9B44C;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    background-color: #2E2622;
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+ul li a {
+    text-decoration: none;
+}
