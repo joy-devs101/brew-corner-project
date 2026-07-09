@@ -3,6 +3,10 @@
     padding: 0;
 }
 
+section {
+    padding: 80px 8%;
+}
+
 /* common */
 .coffee-colour {
     color: #E9B44C;
@@ -53,4 +57,67 @@ header {
     padding: 10px 0;
     background-color: #E9B44C;
     border-radius: 20px;
+}
+
+.our-story {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+    align-items: center;
+}
+
+
+.our-story img {
+    width: 100%;
+}
+
+/* .our-story .right-side {} */
+
+.right-side div h2 {
+    padding-bottom: 12px;
+}
+
+.right-side div p {
+    padding-bottom: 12px;
+}
+
+.right-side div button {
+    padding: 8px 12px;
+    border-radius: 18px;
+    background-color: #E9B44C;
+    /* color: white; */
+    border: none;
+}
+
+.popular-bg {
+    background-color: #F1E7D8;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.card-container .card {
+    background-color: #fff;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.our-menu {
+    text-align: center;
+}
+
+.card img {
+    padding-bottom: 12px;
+}
+
+.card p {
+    padding-bottom: 12px;
+}
+
+.card img {
+    padding-bottom: 12px;
 }
